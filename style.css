@@ -1,0 +1,219 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+/*
+    font-family: "Inter", sans-serif;
+*/
+
+* {
+	padding: 0;
+	margin: 0;
+	font-family: "Inter", sans-serif;
+}
+
+.flex {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+}
+
+h1 {
+	font-size: 56px;
+	font-weight: 800;
+}
+h2 {
+	font-size: 40px;
+	font-weight: 800;
+}
+h3 {
+	font-size: 32px;
+	font-weight: 700;
+	color: rgba(233, 170, 82, 1);
+}
+h4 {
+	font-size: 20px;
+	font-weight: 800;
+}
+h5 {
+	font-size: 18px;
+	font-weight: 800;
+}
+h6 {
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 4.35px;
+	color: black;
+}
+p {
+	font-size: 15px;
+	font-weight: 400;
+	color: rgba(94, 96, 122, 1);
+}
+
+.C1 {
+	color: rgba(0, 0, 26, 1);
+}
+.C2 {
+	color: rgba(241, 93, 81, 1);
+}
+.C3 {
+	color: rgba(100, 244, 138, 1);
+}
+
+button {
+	border: none;
+	background-color: rgba(241, 93, 81, 1);
+	padding: 20px 60px;
+}
+
+img {
+	max-width: 100%;
+}
+
+body {
+	min-height: 100vh;
+	padding: 60px 80px;
+}
+
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	height: 48px;
+}
+
+nav {
+	width: 40%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+a {
+	font-weight: 400;
+	font-size: 15px;
+	text-decoration: none;
+	color: rgba(94, 96, 122, 1);
+}
+
+a:active {
+	border: none;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 70px;
+	margin: 50px 0px;
+}
+
+#TitlePlusNew {
+	display: flex;
+	align-items: stretch;
+	justify-content: space-between;
+	width: 100%;
+	height: 75vh;
+}
+
+#title {
+	width: 69%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+}
+
+#IMG {
+	width: 100%;
+	height: 350px;
+	object-fit: cover;
+}
+
+#DivTitle {
+	align-items: stretch;
+	justify-content: space-between;
+}
+
+#Titre {
+	width: 48%;
+}
+
+#rouge {
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: start;
+	width: 48%;
+}
+
+#rouge p {
+	line-height: 28px;
+}
+
+#New {
+	width: 22%;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: space-between;
+	background-color: rgba(0, 0, 26, 1);
+	color: white;
+	padding: 40px 30px;
+}
+
+hr {
+	background-color: rgba(94, 96, 122, 1);
+}
+
+.LesNews {
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: center;
+	gap: 5px;
+	height: 20%;
+}
+
+#nouveautter {
+	justify-content: space-between;
+	align-items: stretch;
+	width: 100%;
+	height: 22vh;
+}
+
+.NouvImgPlusText {
+	width: 32%;
+	align-items: stretch;
+	gap: 25px;
+}
+
+.NouvImg {
+	width: 33%;
+	object-fit: cover;
+}
+
+.NouvText {
+	flex-direction: column;
+	align-items: start;
+	justify-content: start;
+	gap: 15px;
+	padding: 4px 0px;
+}
+
+table {
+	width: 100%;
+	text-align: left;
+	border-collapse: collapse;
+}
+thead {
+	color: rgba(255, 255, 255, 1);
+	background-color: rgba(0, 0, 0, 1);
+}
+th {
+	width: 15%;
+	padding: 15px 20px;
+}
+td {
+	width: 15%;
+	padding: 15px 20px;
+}
